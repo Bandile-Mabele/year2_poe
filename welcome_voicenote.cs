@@ -8,7 +8,8 @@ namespace poe_chatbot
     {
         public welcome_voicenote()
         {
-
+            //calling method: voice
+            voice();
 
         }// end of constructor
 

@@ -10,11 +10,11 @@ namespace poe_chatbot
     {
         static void Main(string[] args)
         {
+            //instance of class: chatbot_logo
+            new chatbot_logo() { };
+
             //instance of class welcome_voicenote
             new welcome_voicenote() { };
-
-            //instance of class: chatbot_logo
-            new chatbot_logo () { };
 
         }//end of main method
 
