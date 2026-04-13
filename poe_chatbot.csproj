@@ -45,6 +45,8 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="chatbot_logo.cs" />
+    <Compile Include="chatfield.cs" />
+    <Compile Include="greet_and_name.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="welcome_voicenote.cs" />
