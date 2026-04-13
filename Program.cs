@@ -29,12 +29,9 @@ namespace poe_chatbot
             //instance of class: chatfield???????????
             chatfield chatting = new chatfield();
 
-            /*
-             had to create an intance with object usernameObject then assign name from 
-            chatfield class to username from class greet_and_name for continuity 
-             */
-            greet_and_name usernameObject = new greet_and_name();
-            string name = usernameObject.username;
+            
+            //assign name from chatfield class to username from class greet_and_name for continuity 
+            string name = greeting_and_name.username;
 
             //calling method from chatfeild with newly assigned name variable
             chatting.ai_chat(name);

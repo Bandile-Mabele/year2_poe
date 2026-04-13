@@ -77,7 +77,7 @@ namespace poe_chatbot
                 Console.ForegroundColor = ConsoleColor.Blue;
                 Console.Write("CYBERGPT: ");
                 Console.ForegroundColor = ConsoleColor.White;
-                Console.WriteLine("Hey " + username + " how can i assist you on your cyber security queries? :)");
+                Console.WriteLine("Hey " + username + " how can i assist you on your cyber security queries? ^o^");
 
                 //return true as they said
                 return true;

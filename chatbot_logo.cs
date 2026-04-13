@@ -1,8 +1,5 @@
 ﻿using System;
 using System.Drawing;
-using System.Security.Policy;
-using System.Text;
-using System.Web;
 
 namespace poe_chatbot
 {
@@ -29,11 +26,11 @@ namespace poe_chatbot
             Bitmap image = new Bitmap(path);
 
             // Resize for better console fit
-            int width = 150;
-            int height = 70; //(image.Height * width) / image.Width;
+            int width = 80;
+            int height = 40;
             Bitmap resized = new Bitmap(image, new Size(width, height));
 
-            // Default color , you can set yours before this line
+            // Default color
             string asciiChars = "@#S%?*+;:,. ";
 
             //start by the height
