@@ -124,24 +124,4 @@ poe_chatbot/
 | Safe Practices | `update`, `backup`, `antivirus`, `wifi`, `download` |
 
 ---
-
-## 🤝 Contributing
-
-Contributions are welcome! To contribute:
-
-1. Fork the repository
-2. Create a new branch (`git checkout -b feature/new-topic`)
-3. Add your changes
-4. Commit your changes (`git commit -m 'Add responses for new topic'`)
-5. Push to the branch (`git push origin feature/new-topic`)
-6. Open a Pull Request
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
----
-
-> Built as part of a Programming of Entrances (POE) project.
+> Built as part of a Portfolio of Evidence (POE) project.
